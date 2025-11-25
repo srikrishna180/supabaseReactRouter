@@ -1,0 +1,18 @@
+# Dependencies
+node_modules
+
+# Env
+.env
+.env.local
+
+# Build
+dist
+build
+.react-router
+
+# Database migrations (generated)
+app/server/db/migrations
+
+# OS
+.DS_Store
+*.log
